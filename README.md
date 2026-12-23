@@ -2,7 +2,8 @@
 
 An interactive Power BI dashboard that analyzes employee attendance across departments from January to March.
 
-![Attendance Dashboard](dashboard.png)
+![Attendance Dashboard] <img width="1420" height="706" alt="Attendance Dashboard" src="https://github.com/user-attachments/assets/d927ad35-c301-42ca-902a-6d56cc5318e7" />
+
 
 ## Key Metrics
 | Metric | Value |
